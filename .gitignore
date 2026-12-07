@@ -1,0 +1,13 @@
+# Other projects stored in this folder (not part of this repo)
+Book_Rating_Prediction/
+e  comerce.pbix
+
+# Office / Power BI temp and lock files
+~$*
+*.tmp
+.~lock.*
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
